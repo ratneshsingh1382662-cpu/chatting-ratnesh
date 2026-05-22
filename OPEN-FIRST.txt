@@ -1,0 +1,9 @@
+To open the chat app, do not double-click app.js, sw.js, styles.css, or manifest.json.
+
+Use this link:
+http://127.0.0.1:4173/index.html?v=2
+
+Or double-click:
+OPEN-CHAT-APP.bat
+
+The app.js file is only code for the browser. If you double-click it, Windows Script Host will show a syntax error.

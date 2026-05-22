@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chatting App</title>
+    <meta name="theme-color" content="#0f7b7c" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="sidebar" aria-label="Chats">
+        <div class="brand-row">
+          <div>
+            <p class="eyebrow">Messages</p>
+            <h1>Pulse Chat</h1>
+          </div>
+          <div class="brand-actions">
+            <button class="icon-button" id="newContactButton" type="button" aria-label="Add friend" title="Add friend">+</button>
+            <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle theme" title="Toggle theme">D</button>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" hidden>
+          <label>
+            <span>Friend name</span>
+            <input id="contactName" type="text" placeholder="Enter name" autocomplete="name" required />
+          </label>
+          <label>
+            <span>Contact number</span>
+            <input id="contactNumber" type="tel" placeholder="Enter mobile number" autocomplete="tel" required />
+          </label>
+          <div class="contact-actions">
+            <button class="secondary-button" id="cancelContact" type="button">Cancel</button>
+            <button class="primary-button" type="submit">Add friend</button>
+          </div>
+        </form>
+
+        <label class="search">
+          <span aria-hidden="true">Search</span>
+          <input id="chatSearch" type="search" placeholder="Search chats or numbers" autocomplete="off" />
+        </label>
+
+        <nav class="chat-list" id="chatList" aria-label="Conversation list"></nav>
+      </aside>
+
+      <section class="chat-panel" aria-label="Active conversation">
+        <header class="chat-header">
+          <button class="icon-button mobile-only" id="backButton" type="button" aria-label="Show chats" title="Show chats">&lt;</button>
+          <div class="avatar large" id="activeAvatar" aria-hidden="true"></div>
+          <div class="chat-title">
+            <h2 id="activeName">Select a chat</h2>
+            <p id="activeStatus">Choose a conversation to begin</p>
+          </div>
+          <button class="icon-button" id="clearChat" type="button" aria-label="Clear active chat" title="Clear chat">X</button>
+        </header>
+
+        <div class="messages" id="messages" aria-live="polite"></div>
+
+        <form class="composer" id="composer">
+          <button class="icon-button" type="button" id="quickReply" aria-label="Add quick reply" title="Quick reply">+</button>
+          <label class="message-input">
+            <span class="sr-only">Message</span>
+            <textarea id="messageInput" rows="1" placeholder="Write a message..." maxlength="500"></textarea>
+          </label>
+          <button class="send-button" type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

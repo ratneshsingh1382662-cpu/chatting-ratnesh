@@ -1,0 +1,9 @@
+{
+  "name": "chatting-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Installable browser chatting app.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
